@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#151514" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Štítky" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="./ikona.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./ikona-192.png" />
+    <title>Štítky</title>
+    <script>
+      // tmavý/světlý režim nastavit hned, ať stránka neblikne (stejná logika jako useTheme.ts)
+      ;(function () {
+        var m = localStorage.getItem('tiskarny-theme')
+        var d = m === 'dark' || (m !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = d ? 'dark' : 'light'
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-Ck2n_PqT.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-FW4P4tE8.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js" defer></script></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
